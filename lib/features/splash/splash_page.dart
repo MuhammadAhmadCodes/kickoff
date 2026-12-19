@@ -175,7 +175,7 @@ class _Titles extends StatelessWidget {
                           fontSize: 28 * k,
                           fontWeight: FontWeight.w700,
                           letterSpacing: 7 * k,
-                          color: const Color(0xFFBEE8C8),
+                          color: const Color(0xFFB4EB52),
                         ),
                       ),
                     ),
