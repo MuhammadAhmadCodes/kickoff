@@ -8,9 +8,11 @@ KickOff is a Flutter app for booking stadium tickets. It opens with an animated 
 
 ## Screenshots
 
-| Splash | Home | Seat selection | Ticket |
+Captured from the Android APK built by GitHub Actions.
+
+| Home | Your seats | Booking confirmed | Ticket QR |
 |:--:|:--:|:--:|:--:|
-| ![Splash](docs/screenshots/01_splash.png) | ![Home](docs/screenshots/02_home.png) | ![Seats](docs/screenshots/03_seats.png) | ![Ticket](docs/screenshots/04_ticket.png) |
+| <img src="docs/screenshots/home.jpg" width="200" alt="Home"> | <img src="docs/screenshots/seats.jpg" width="200" alt="Your seats"> | <img src="docs/screenshots/booking.jpg" width="200" alt="Booking confirmed"> | <img src="docs/screenshots/ticket.jpg" width="200" alt="Ticket with QR code"> |
 
 ## Features
 
