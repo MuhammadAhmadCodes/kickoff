@@ -9,6 +9,10 @@ analyzer:
     # favour of `material_ui`. It is only a hint and the import still works, so it is
     # silenced here. Delete these two lines to see all deprecation hints again.
     deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - web/**
+    - android/**
 
 linter:
   rules:

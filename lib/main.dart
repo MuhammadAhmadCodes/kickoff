@@ -14,8 +14,6 @@ Future<void> main() async {
   ]);
   unawaited(SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge));
 
-  // Shared cloud database (Firebase). Falls back to this-device-only storage
-  // when Firebase is not configured or cannot start.
   final cloud = await FirebaseBootstrap.tryInit();
   final deps = await AppDependencies.create(cloud: cloud);
   runApp(KickoffApp(deps: deps));
