@@ -1,0 +1,19 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+  errors:
+    # Newest Flutter versions flag `package:flutter/material.dart` as deprecated in
+    # favour of `material_ui`. It is only a hint and the import still works, so it is
+    # silenced here. Delete these two lines to see all deprecation hints again.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    - always_declare_return_types
+    - avoid_print
+    - prefer_final_locals
+    - unawaited_futures
+    - use_build_context_synchronously
